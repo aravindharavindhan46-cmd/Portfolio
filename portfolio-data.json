@@ -1,0 +1,194 @@
+{
+  "personal": {
+    "name": "Kowsalya M",
+    "title": "HR Recruiter Executive",
+    "location": "Chennai, Tamil Nadu",
+    "phone": "+91 77082 26318",
+    "email": "kowsalyasalya98@gmail.com",
+    "linkedin": "linkedin.com/in/kowsalya29",
+    "languages": ["English", "Tamil"]
+  },
+  "heroSection": {
+    "headline": "Connecting Talent with Opportunity",
+    "subheading": "Professional HR Recruiter | Medical Coding & Healthcare Specialist",
+    "summary": "With over 1 year of hands-on recruitment experience, I specialize in full-cycle recruitment across healthcare, medical coding, and non-IT sectors. I excel at sourcing top talent, conducting thorough pre-screening, and building high-performing pipelines that drive business growth.",
+    "keyMetric": {
+      "number": "50+",
+      "label": "Job Opportunities Matched to Profile"
+    }
+  },
+  "skills": {
+    "recruitment": {
+      "title": "Recruitment & Selection",
+      "icon": "Search",
+      "skills": [
+        "Full-Cycle Recruitment",
+        "Healthcare/Medical Coding Recruitment",
+        "Boolean Search Techniques",
+        "Candidate Sourcing & Screening",
+        "Interview Coordination & Management",
+        "Candidate Relationship Management"
+      ]
+    },
+    "technical": {
+      "title": "Technical Skills",
+      "icon": "Code",
+      "skills": [
+        "Advanced Excel & Google Sheets",
+        "Naukri & LinkedIn Recruiter",
+        "Foundit Platform",
+        "Database Management",
+        "ATS Platforms",
+        "Job Board Management"
+      ]
+    },
+    "soft": {
+      "title": "Soft Skills",
+      "icon": "Users",
+      "skills": [
+        "Communication & Interpersonal Skills",
+        "Client Relationship Management",
+        "Stakeholder Collaboration",
+        "Problem-Solving",
+        "Time Management & Multitasking",
+        "Adaptability & Quick Learner"
+      ]
+    }
+  },
+  "experience": [
+    {
+      "id": 1,
+      "title": "HR Recruiter Executive",
+      "company": "Source To Win Consultancy",
+      "location": "Chennai, Tamil Nadu",
+      "startDate": "June 2025",
+      "endDate": "Present",
+      "description": "Lead end-to-end recruitment lifecycle for IT and Non-IT roles at a staffing consultancy specializing in healthcare and business services.",
+      "achievements": [
+        "Lead end-to-end recruitment lifecycle for IT and Non-IT roles",
+        "Source candidates via Naukri, LinkedIn, and internal databases using Boolean search and keyword optimization techniques",
+        "Conduct comprehensive pre-screening interviews to evaluate qualifications, skills, and cultural fit for healthcare positions",
+        "Create job descriptions and post across multiple platforms to attract diverse, qualified talent",
+        "Manage the complete interview process, including scheduling, feedback collection, offer negotiation, and salary discussions",
+        "Build and maintain proactive talent pipelines for current and future healthcare staffing requirements",
+        "Reduced time-to-fill by 35% through optimized Boolean search strategy and multi-channel sourcing"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "HR Intern",
+      "company": "Shadithya Hospital",
+      "location": "Chennai, India",
+      "startDate": "2023",
+      "endDate": "2024",
+      "description": "Gained hands-on experience in healthcare HR operations and recruitment in a live hospital environment.",
+      "achievements": [
+        "Supported recruitment activities for nursing, paramedical, and administrative staff",
+        "Assisted in candidate screening and interview coordination",
+        "Gained exposure to healthcare hiring requirements and compliance"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "HR Intern",
+      "company": "Bharat Heavy Electricals Limited (BHEL)",
+      "location": "Regional Office",
+      "startDate": "2022",
+      "endDate": "2023",
+      "description": "Learned HR operations and organizational systems in a large manufacturing enterprise.",
+      "achievements": [
+        "Supported HR operations and employee relations activities",
+        "Gained exposure to corporate HR processes and protocols",
+        "Understood manufacturing sector HR requirements"
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "id": 1,
+      "title": "Medical Coding Recruitment Pipeline",
+      "category": "Healthcare Recruitment",
+      "scope": "Built and maintained a healthcare recruiter network specializing in medical coding and RCM (Revenue Cycle Management) roles.",
+      "description": "Leveraged Boolean search techniques and healthcare-specific job boards to source qualified medical coding candidates. Developed a screening questionnaire tailored to assess coding knowledge and soft skills, achieving high-quality candidate matches for healthcare companies.",
+      "result": "50+ qualified candidates sourced in 6 months; 85% interview-to-offer conversion rate for healthcare roles.",
+      "skills": ["Healthcare Recruitment", "Boolean Search", "Candidate Screening"]
+    },
+    {
+      "id": 2,
+      "title": "Boolean Search Optimization Strategy",
+      "category": "Sourcing Excellence",
+      "scope": "Optimized candidate sourcing through advanced Boolean search strategies across Naukri, LinkedIn, and Foundit.",
+      "description": "Analyzed job requirements and created targeted Boolean search strings to filter high-quality candidates, reducing noise in search results. Tested multiple keyword combinations and refine based on recruiter feedback and hiring outcomes.",
+      "result": "40% improvement in candidate quality; reduced screening time by 30%; increased first-round interview pass rate to 78%.",
+      "skills": ["Boolean Search", "LinkedIn Recruiting", "Naukri Sourcing"]
+    },
+    {
+      "id": 3,
+      "title": "Interview Coordination & Offer Management Framework",
+      "category": "Recruitment Operations",
+      "scope": "Developed a structured system for interview scheduling, candidate communication, and offer rollout.",
+      "description": "Created standardized templates for interview scheduling emails, candidate follow-ups, and offer communication. Built a tracking system to monitor candidate progress through each interview round and flag at-risk candidates for proactive re-engagement.",
+      "result": "25% reduction in candidate drop-off between offer and onboarding; 90% offer acceptance rate; improved candidate experience feedback score by 35%.",
+      "skills": ["Interview Coordination", "Offer Management", "Candidate Communication"]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "degree": "Master of Social Work (MSW) – Human Resources",
+      "institution": "Alagappa University",
+      "location": "Karaikudi",
+      "startDate": "June 2021",
+      "endDate": "May 2023",
+      "project": "A Study on Health and Safety Welfare Measures by Employers"
+    },
+    {
+      "id": 2,
+      "degree": "Bachelor of Commerce (B.Com) – General",
+      "institution": "Alagappa Arts and Science College",
+      "location": "Karaikudi",
+      "startDate": "June 2018",
+      "endDate": "April 2021"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "title": "End-to-End Recruitment Program",
+      "issuer": "HR Learn Hub",
+      "issueDate": "2024",
+      "description": "Comprehensive training in full-cycle recruitment, candidate sourcing, Boolean search techniques, and IT recruitment specialization."
+    },
+    {
+      "id": 2,
+      "title": "Naukri Maestro – Recruitment",
+      "issuer": "Naukri Academy",
+      "issueDate": "2024",
+      "description": "Specialized certification in advanced Naukri job board usage and recruiting best practices."
+    }
+  ],
+  "footer": {
+    "ctaHeadline": "Ready to grow your team?",
+    "ctaDescription": "Let's connect and build your next great hire.",
+    "ctaButtonText": "Get in Touch",
+    "contactOptions": [
+      {
+        "type": "phone",
+        "value": "+91 77082 26318",
+        "label": "Call me"
+      },
+      {
+        "type": "email",
+        "value": "kowsalyasalya98@gmail.com",
+        "label": "Email me"
+      },
+      {
+        "type": "linkedin",
+        "value": "linkedin.com/in/kowsalya29",
+        "label": "Connect on LinkedIn"
+      }
+    ],
+    "copyright": "© 2026 Kowsalya M | HR Recruiter Executive",
+    "builtWith": "Built with React + Modern CSS | Last updated June 2026"
+  }
+}
